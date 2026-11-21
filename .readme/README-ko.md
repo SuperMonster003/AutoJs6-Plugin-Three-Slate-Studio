@@ -280,6 +280,12 @@ native libraries: libandroidx.graphics.path.so of Jetpack Compose only (arm64-v8
 
 ******
 
+#### v1.0.2
+
+_2026/11/21_
+
+- `수정` 모양이 AutoJs6를 따르고 시스템 언어나 야간 모드가 AutoJs6와 다를 때, 플러그인 화면을 열거나 화면으로 돌아올 때, 또는 설정에서 모양을 바꾼 뒤 화면이 잠시 시스템 언어와 야간 모드로 표시되던 (검은 화면이 한 번 깜박이는 등) 문제
+
 #### v1.0.1
 
 _2026/11/20_

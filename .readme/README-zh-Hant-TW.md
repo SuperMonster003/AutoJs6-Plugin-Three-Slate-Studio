@@ -280,6 +280,12 @@ native libraries: libandroidx.graphics.path.so of Jetpack Compose only (arm64-v8
 
 ******
 
+#### v1.0.2
+
+_2026/11/21_
+
+- `修復` 外觀跟隨 AutoJs6, 而系統的語言或夜間模式與 AutoJs6 不同時, 開啟或返回外掛介面, 以及在設定中變更外觀後, 介面偶爾先按系統的語言與夜間模式顯示一下 (例如閃過一次黑色背景) 再變回來
+
 #### v1.0.1
 
 _2026/11/20_
