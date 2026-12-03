@@ -45,7 +45,7 @@ console.log(flac.path, flac.durationMillis);
 - لكل طريقة معالجة أيضا شكل `Async` يعيد Promise, مثل `video.trimAsync`; ولا يمكن استدعاء الأشكال المتزامنة على خيط واجهة المستخدم. وإيقاف السكربت يلغي مهامه غير المكتملة.
 - تحل المسارات النسبية بالنسبة إلى مجلد عمل السكربت. وعند حذف مسار الإخراج تحفظ النتائج حسب نوعها في مجلد ⁨3-Slate Studio⁩ داخل `Movies` أو `Music` أو `Pictures`.
 - يتولى AutoJs6 تسجيل الشاشة عبر `video.record` وتسجيل الصوت عبر `audio.record`, فلا يحتاجان إلى هذه الإضافة; وتستخدم التركيبات متعددة المسارات `video.compose`, الذي يشترك في صيغة المشروع مع المونتاج على المخطط الزمني.
-- جميع الطرق والخيارات موضحة في قسمي [video](https://docs.autojs6.com/#/video) و[audio](https://docs.autojs6.com/#/audio) من وثائق AutoJs6.
+- جميع الطرق والخيارات موضحة في قسمي [video](https://supermonster003.github.io/AutoJs6-Documentation/#/video) و[audio](https://supermonster003.github.io/AutoJs6-Documentation/#/audio) من وثائق AutoJs6.
 
 ### المتطلبات
 
@@ -73,4 +73,4 @@ console.log(flac.path, flac.durationMillis);
 
 يمكن للتطبيق أن يمنع التطبيقات الأخرى من التقاط الصوت الذي يشغله, وتبقى هذه التطبيقات صامتة في الصوت الداخلي. لتسجيل هذه الأصوات استخدم "الميكروفون".
 
-تفاصيل الشاشات والأذونات والسكربتات المكافئة موجودة في قسم [⁨3-Slate Studio⁩](https://docs.autojs6.com/#/threeSlateStudio) من وثائق AutoJs6.
+تفاصيل الشاشات والأذونات والسكربتات المكافئة موجودة في قسم [⁨3-Slate Studio⁩](https://supermonster003.github.io/AutoJs6-Documentation/#/threeSlateStudio) من وثائق AutoJs6.

@@ -47,7 +47,7 @@
     "如需在脚本中使用 `video` 与 `audio` 的加工方法, 请使用 AutoJs6 {{ required_host_version_name }} (内部版本号 {{ required_host_version_code }}) 或更高版本, 并在插件中心启用本插件."
   ],
   "p_usage_note": "插件支持 Android {{ min_android_version }} (API {{ android_min_sdk }}) 及以上设备. 唯一的原生库来自 Jetpack Compose, 已按 16 KB 内存页对齐, 因此所有 ABI 共用一个安装包.",
-  "p_script_api_intro": "脚本通过全局模块 `video` 与 `audio` (也可写作 `$video` 与 `$audio`) 使用这些功能 (全部方法与选项见 AutoJs6 文档的 [video](https://docs.autojs6.com/#/video) 与 [audio](https://docs.autojs6.com/#/audio) 章节)",
+  "p_script_api_intro": "脚本通过全局模块 `video` 与 `audio` (也可写作 `$video` 与 `$audio`) 使用这些功能 (全部方法与选项见 AutoJs6 文档的 [video](https://supermonster003.github.io/AutoJs6-Documentation/#/video) 与 [audio](https://supermonster003.github.io/AutoJs6-Documentation/#/audio) 章节)",
   "api_points": [
     "每个加工方法都有阻塞形态与返回 Promise 的 `xxxAsync` 形态; `options.onProgress(progress)` 报告 `percent`, `stage` 与 `etaMillis`, 停止脚本即取消其任务.",
     "省略 `output` 时, 视频输出到 `Movies/3-Slate Studio/`, 音频输出到 `Music/3-Slate Studio/`, 抽帧, 缩略图与 GIF 输出到 `Pictures/3-Slate Studio/`, 文件名由源文件名, 操作与时间组成; 结果带实际路径与媒体信息, 并登记到媒体库.",
@@ -302,7 +302,7 @@
     "加工方法都有返回 Promise 的 `Async` 形态, 例如 `video.trimAsync`; 同步形态不能在 UI 线程调用. 停止脚本会取消它未完成的任务.",
     "相对路径按脚本工作目录解析. 省略输出路径时, 结果按类型存入 `Movies`, `Music` 或 `Pictures` 中的 3-Slate Studio 文件夹.",
     "录屏 `video.record` 与录音 `audio.record` 由 AutoJs6 完成, 不需要本插件; 多轨合成用 `video.compose`, 它与时间线剪辑使用相同的工程格式.",
-    "全部方法与选项见 AutoJs6 文档的 [video](https://docs.autojs6.com/#/video) 与 [audio](https://docs.autojs6.com/#/audio) 章节."
+    "全部方法与选项见 AutoJs6 文档的 [video](https://supermonster003.github.io/AutoJs6-Documentation/#/video) 与 [audio](https://supermonster003.github.io/AutoJs6-Documentation/#/audio) 章节."
   ],
   "instruction_h3_requirements": "运行要求",
   "instruction_requirements": [
@@ -331,5 +331,5 @@
       "a": "应用可以禁止其他应用捕获它播放的声音, 这类应用在内录中为静音. 需要录下这些声音时改用 \"麦克风\"."
     }
   ],
-  "instruction_p_more": "界面, 权限与等价脚本的详细说明见 AutoJs6 文档的 [3-Slate Studio](https://docs.autojs6.com/#/threeSlateStudio) 章节."
+  "instruction_p_more": "界面, 权限与等价脚本的详细说明见 AutoJs6 文档的 [3-Slate Studio](https://supermonster003.github.io/AutoJs6-Documentation/#/threeSlateStudio) 章节."
 }

@@ -93,7 +93,7 @@ These screenshots come from Android 12 and 13 phones in the light theme with the
 
 ******
 
-Scripts use these features through the global modules `video` and `audio` (also available as `$video` and `$audio`) (the AutoJs6 documentation of [video](https://docs.autojs6.com/#/video) and [audio](https://docs.autojs6.com/#/audio) describes every method and option):
+Scripts use these features through the global modules `video` and `audio` (also available as `$video` and `$audio`) (the AutoJs6 documentation of [video](https://supermonster003.github.io/AutoJs6-Documentation/#/video) and [audio](https://supermonster003.github.io/AutoJs6-Documentation/#/audio) describes every method and option):
 
 ```javascript
 let a = video.trim("/sdcard/Movies/a.mp4", { start: 0, end: 5000 });
@@ -298,7 +298,7 @@ _2026/11/20_
 _2026/11/08_
 
 - `Hint` Processing media with video / audio in scripts needs AutoJs6 6.8.1 (internal build 6641) or later; the plugin screens, the timeline editor and the Studio recorder do not depend on AutoJs6
-- `Hint` See the [video](https://docs.autojs6.com/#/video) and [audio](https://docs.autojs6.com/#/audio) chapters of the AutoJs6 documentation for the script API
+- `Hint` See the [video](https://supermonster003.github.io/AutoJs6-Documentation/#/video) and [audio](https://supermonster003.github.io/AutoJs6-Documentation/#/audio) chapters of the AutoJs6 documentation for the script API
 - `Feature` Video processing: trim, join, speed (0.25x - 8x), scale, rotate, crop and flip, text or image watermarks, audio track extraction or removal, and transcoding (H.264, or H.265 where the device supports it)
 - `Feature` Frames, thumbnails and GIF: PNG / JPG files or Image objects, and a built-in GIF encoder (palette, dithering, looping)
 - `Feature` Audio processing: trim, join, mix (scaled down automatically when it would clip), volume and fades, speed, and conversion to M4A / WAV / FLAC / OGG (OGG needs Android 10+)

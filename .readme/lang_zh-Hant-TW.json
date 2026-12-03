@@ -47,7 +47,7 @@
     "如需在指令碼中使用 `video` 與 `audio` 的處理方法, 請使用 AutoJs6 {{ required_host_version_name }} (內部版本號 {{ required_host_version_code }}) 或更新版本, 並在外掛中心啟用本外掛."
   ],
   "p_usage_note": "外掛支援 Android {{ min_android_version }} (API {{ android_min_sdk }}) 以上的裝置. 唯一的原生程式庫來自 Jetpack Compose, 已依 16 KB 記憶體分頁對齊, 因此所有 ABI 共用一個安裝套件.",
-  "p_script_api_intro": "指令碼透過全域模組 `video` 與 `audio` (也可寫作 `$video` 與 `$audio`) 使用這些功能 (所有方法與選項請參閱 AutoJs6 文件的 [video](https://docs.autojs6.com/#/video) 與 [audio](https://docs.autojs6.com/#/audio) 章節)",
+  "p_script_api_intro": "指令碼透過全域模組 `video` 與 `audio` (也可寫作 `$video` 與 `$audio`) 使用這些功能 (所有方法與選項請參閱 AutoJs6 文件的 [video](https://supermonster003.github.io/AutoJs6-Documentation/#/video) 與 [audio](https://supermonster003.github.io/AutoJs6-Documentation/#/audio) 章節)",
   "api_points": [
     "每個處理方法都有阻塞形式與傳回 Promise 的 `xxxAsync` 形式; `options.onProgress(progress)` 回報 `percent`, `stage` 與 `etaMillis`, 停止指令碼即取消其工作.",
     "省略 `output` 時, 影片輸出到 `Movies/3-Slate Studio/`, 音訊輸出到 `Music/3-Slate Studio/`, 影格, 縮圖與 GIF 輸出到 `Pictures/3-Slate Studio/`, 檔名由來源檔名, 操作與時間組成; 結果附帶實際路徑與媒體資訊, 並登記到媒體庫.",
@@ -302,7 +302,7 @@
     "處理方法都有傳回 Promise 的 `Async` 形式, 例如 `video.trimAsync`; 同步形式不能在 UI 執行緒呼叫. 停止指令碼會取消它未完成的工作.",
     "相對路徑依指令碼工作目錄解析. 省略輸出路徑時, 結果依類型存入 `Movies`, `Music` 或 `Pictures` 中的 3-Slate Studio 資料夾.",
     "螢幕錄影 `video.record` 與錄音 `audio.record` 由 AutoJs6 完成, 不需要本外掛; 多軌合成用 `video.compose`, 它與時間軸剪輯使用相同的專案格式.",
-    "全部方法與選項見 AutoJs6 文件的 [video](https://docs.autojs6.com/#/video) 與 [audio](https://docs.autojs6.com/#/audio) 章節."
+    "全部方法與選項見 AutoJs6 文件的 [video](https://supermonster003.github.io/AutoJs6-Documentation/#/video) 與 [audio](https://supermonster003.github.io/AutoJs6-Documentation/#/audio) 章節."
   ],
   "instruction_h3_requirements": "執行需求",
   "instruction_requirements": [
@@ -331,5 +331,5 @@
       "a": "應用程式可以禁止其他應用程式擷取它播放的聲音, 這類應用程式在內錄中會是靜音. 需要錄下這些聲音時改用 \"麥克風\"."
     }
   ],
-  "instruction_p_more": "畫面, 權限與等效指令碼的詳細說明見 AutoJs6 文件的 [3-Slate Studio](https://docs.autojs6.com/#/threeSlateStudio) 章節."
+  "instruction_p_more": "畫面, 權限與等效指令碼的詳細說明見 AutoJs6 文件的 [3-Slate Studio](https://supermonster003.github.io/AutoJs6-Documentation/#/threeSlateStudio) 章節."
 }

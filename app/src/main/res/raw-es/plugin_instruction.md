@@ -45,7 +45,7 @@ console.log(flac.path, flac.durationMillis);
 - Cada método de procesamiento tiene también una forma `Async` que devuelve una Promise, por ejemplo `video.trimAsync`; las formas síncronas no se pueden llamar en el hilo de la UI. Detener un script cancela sus tareas sin terminar.
 - Las rutas relativas se resuelven respecto al directorio de trabajo del script. Si se omite la ruta de salida, los resultados se guardan según su tipo en la carpeta 3-Slate Studio de `Movies`, `Music` o `Pictures`.
 - La grabación de pantalla con `video.record` y la grabación de audio con `audio.record` las realiza AutoJs6 y no necesitan este complemento; las composiciones multipista usan `video.compose`, que comparte el formato de proyecto de la edición en línea de tiempo.
-- Todos los métodos y opciones se describen en las secciones [video](https://docs.autojs6.com/#/video) y [audio](https://docs.autojs6.com/#/audio) de la documentación de AutoJs6.
+- Todos los métodos y opciones se describen en las secciones [video](https://supermonster003.github.io/AutoJs6-Documentation/#/video) y [audio](https://supermonster003.github.io/AutoJs6-Documentation/#/audio) de la documentación de AutoJs6.
 
 ### Requisitos
 
@@ -73,4 +73,4 @@ La optimización de batería o las restricciones en segundo plano pueden retrasa
 
 Una aplicación puede prohibir que otras capturen el sonido que reproduce, y esas aplicaciones quedan en silencio en el audio interno. Usa "Micrófono" para grabar esos sonidos.
 
-Los detalles de las pantallas, los permisos y los scripts equivalentes están en la sección [3-Slate Studio](https://docs.autojs6.com/#/threeSlateStudio) de la documentación de AutoJs6.
+Los detalles de las pantallas, los permisos y los scripts equivalentes están en la sección [3-Slate Studio](https://supermonster003.github.io/AutoJs6-Documentation/#/threeSlateStudio) de la documentación de AutoJs6.

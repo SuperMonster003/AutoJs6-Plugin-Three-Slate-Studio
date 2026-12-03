@@ -45,7 +45,7 @@ console.log(flac.path, flac.durationMillis);
 - 加工方法都有返回 Promise 的 `Async` 形态, 例如 `video.trimAsync`; 同步形态不能在 UI 线程调用. 停止脚本会取消它未完成的任务.
 - 相对路径按脚本工作目录解析. 省略输出路径时, 结果按类型存入 `Movies`, `Music` 或 `Pictures` 中的 3-Slate Studio 文件夹.
 - 录屏 `video.record` 与录音 `audio.record` 由 AutoJs6 完成, 不需要本插件; 多轨合成用 `video.compose`, 它与时间线剪辑使用相同的工程格式.
-- 全部方法与选项见 AutoJs6 文档的 [video](https://docs.autojs6.com/#/video) 与 [audio](https://docs.autojs6.com/#/audio) 章节.
+- 全部方法与选项见 AutoJs6 文档的 [video](https://supermonster003.github.io/AutoJs6-Documentation/#/video) 与 [audio](https://supermonster003.github.io/AutoJs6-Documentation/#/audio) 章节.
 
 ### 运行要求
 
@@ -73,4 +73,4 @@ console.log(flac.path, flac.durationMillis);
 
 应用可以禁止其他应用捕获它播放的声音, 这类应用在内录中为静音. 需要录下这些声音时改用 "麦克风".
 
-界面, 权限与等价脚本的详细说明见 AutoJs6 文档的 [3-Slate Studio](https://docs.autojs6.com/#/threeSlateStudio) 章节.
+界面, 权限与等价脚本的详细说明见 AutoJs6 文档的 [3-Slate Studio](https://supermonster003.github.io/AutoJs6-Documentation/#/threeSlateStudio) 章节.

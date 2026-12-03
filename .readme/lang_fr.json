@@ -47,7 +47,7 @@
     "Pour utiliser les méthodes de traitement de `video` et `audio` dans les scripts, utilisez AutoJs6 {{ required_host_version_name }} (version interne {{ required_host_version_code }}) ou ultérieure et activez le plugin dans le centre des plugins."
   ],
   "p_usage_note": "Le plugin prend en charge les appareils sous Android {{ min_android_version }} (API {{ android_min_sdk }}) ou ultérieur. Sa seule bibliothèque native provient de Jetpack Compose et est alignée sur des pages mémoire de 16 KB, si bien qu'un seul paquet sert toutes les ABI.",
-  "p_script_api_intro": "Les scripts utilisent ces fonctions via les modules globaux `video` et `audio` (également disponibles sous les noms `$video` et `$audio`) (la documentation d'AutoJs6 de [video](https://docs.autojs6.com/#/video) et [audio](https://docs.autojs6.com/#/audio) décrit chaque méthode et option)",
+  "p_script_api_intro": "Les scripts utilisent ces fonctions via les modules globaux `video` et `audio` (également disponibles sous les noms `$video` et `$audio`) (la documentation d'AutoJs6 de [video](https://supermonster003.github.io/AutoJs6-Documentation/#/video) et [audio](https://supermonster003.github.io/AutoJs6-Documentation/#/audio) décrit chaque méthode et option)",
   "api_points": [
     "Chaque méthode de traitement existe sous une forme bloquante et sous une forme `xxxAsync` qui renvoie une Promise; `options.onProgress(progress)` indique `percent`, `stage` et `etaMillis`, et l'arrêt du script annule ses tâches.",
     "Si `output` est omis, les vidéos vont dans `Movies/3-Slate Studio/`, l'audio dans `Music/3-Slate Studio/`, et les images extraites, miniatures et GIF dans `Pictures/3-Slate Studio/`, avec un nom formé de la source, de l'opération et de l'heure; les résultats contiennent le chemin réel et les informations du média et sont enregistrés dans la médiathèque.",
@@ -302,7 +302,7 @@
     "Chaque méthode de traitement a aussi une forme `Async` qui renvoie une Promise, par exemple `video.trimAsync`; les formes synchrones ne peuvent pas être appelées sur le thread UI. Arrêter un script annule ses tâches non terminées.",
     "Les chemins relatifs sont résolus par rapport au répertoire de travail du script. Sans chemin de sortie, les résultats sont enregistrés selon leur type dans le dossier 3-Slate Studio de `Movies`, `Music` ou `Pictures`.",
     "L'enregistrement de l'écran avec `video.record` et l'enregistrement audio avec `audio.record` sont assurés par AutoJs6 et ne nécessitent pas ce plugin; les compositions multipistes utilisent `video.compose`, qui partage le format de projet du montage sur timeline.",
-    "Toutes les méthodes et options sont décrites dans les sections [video](https://docs.autojs6.com/#/video) et [audio](https://docs.autojs6.com/#/audio) de la documentation AutoJs6."
+    "Toutes les méthodes et options sont décrites dans les sections [video](https://supermonster003.github.io/AutoJs6-Documentation/#/video) et [audio](https://supermonster003.github.io/AutoJs6-Documentation/#/audio) de la documentation AutoJs6."
   ],
   "instruction_h3_requirements": "Prérequis",
   "instruction_requirements": [
@@ -331,5 +331,5 @@
       "a": "Une application peut interdire aux autres de capturer le son qu'elle lit; elle reste alors muette dans le son interne. Utilisez \"Micro\" pour enregistrer ces sons."
     }
   ],
-  "instruction_p_more": "Les écrans, les autorisations et les scripts équivalents sont détaillés dans la section [3-Slate Studio](https://docs.autojs6.com/#/threeSlateStudio) de la documentation AutoJs6."
+  "instruction_p_more": "Les écrans, les autorisations et les scripts équivalents sont détaillés dans la section [3-Slate Studio](https://supermonster003.github.io/AutoJs6-Documentation/#/threeSlateStudio) de la documentation AutoJs6."
 }

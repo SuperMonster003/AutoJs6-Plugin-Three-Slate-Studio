@@ -22,7 +22,7 @@
 ###### 2026/11/08
 
 * `Note` Traiter des médias avec video / audio dans les scripts nécessite AutoJs6 6.8.1 (version interne 6641) ou ultérieure; les écrans du plugin, l'éditeur de timeline et l'enregistreur Studio ne dépendent pas d'AutoJs6
-* `Note` L'API de script est décrite dans les chapitres [video](https://docs.autojs6.com/#/video) et [audio](https://docs.autojs6.com/#/audio) de la documentation d'AutoJs6
+* `Note` L'API de script est décrite dans les chapitres [video](https://supermonster003.github.io/AutoJs6-Documentation/#/video) et [audio](https://supermonster003.github.io/AutoJs6-Documentation/#/audio) de la documentation d'AutoJs6
 * `Fonctionnalité` Traitement vidéo: découpe, assemblage, vitesse (0.25x - 8x), redimensionnement, rotation, recadrage et retournement, filigranes texte ou image, extraction ou suppression de la piste audio, et transcodage (H.264, ou H.265 si l'appareil le prend en charge)
 * `Fonctionnalité` Images extraites, miniatures et GIF: fichiers PNG / JPG ou objets Image, et un encodeur GIF intégré (palette, tramage, boucle)
 * `Fonctionnalité` Traitement audio: découpe, assemblage, mixage (réduit automatiquement s'il saturerait), volume et fondus, vitesse, et conversion en M4A / WAV / FLAC / OGG (OGG exige Android 10+)

@@ -47,7 +47,7 @@
     "スクリプトで `video` と `audio` の処理メソッドを使うには, AutoJs6 {{ required_host_version_name }} (内部バージョン {{ required_host_version_code }}) 以降を使い, プラグインセンターでプラグインを有効にします."
   ],
   "p_usage_note": "プラグインは Android {{ min_android_version }} (API {{ android_min_sdk }}) 以降の端末に対応しています. 唯一のネイティブライブラリは Jetpack Compose のもので, 16 KB メモリページに揃えられているため, パッケージはすべての ABI 共通の 1 つです.",
-  "p_script_api_intro": "スクリプトはグローバルモジュール `video` と `audio` (`$video` と `$audio` とも書けます) からこれらの機能を使います (すべてのメソッドとオプションは AutoJs6 のドキュメントの [video](https://docs.autojs6.com/#/video) と [audio](https://docs.autojs6.com/#/audio) にあります)",
+  "p_script_api_intro": "スクリプトはグローバルモジュール `video` と `audio` (`$video` と `$audio` とも書けます) からこれらの機能を使います (すべてのメソッドとオプションは AutoJs6 のドキュメントの [video](https://supermonster003.github.io/AutoJs6-Documentation/#/video) と [audio](https://supermonster003.github.io/AutoJs6-Documentation/#/audio) にあります)",
   "api_points": [
     "各処理メソッドには, 完了まで待つ形式と Promise を返す `xxxAsync` 形式があります. `options.onProgress(progress)` は `percent`, `stage`, `etaMillis` を報告し, スクリプトを停止するとそのタスクは取り消されます.",
     "`output` を省略すると, 動画は `Movies/3-Slate Studio/` に, 音声は `Music/3-Slate Studio/` に, フレーム, サムネイル, GIF は `Pictures/3-Slate Studio/` に, 元ファイル名, 操作, 時刻からなる名前で保存されます. 結果には実際のパスとメディア情報が含まれ, メディアライブラリにも登録されます.",
@@ -302,7 +302,7 @@
     "加工メソッドにはすべて Promise を返す `Async` 形式 (例: `video.trimAsync`) があり, 同期形式は UI スレッドで呼び出せません. スクリプトを停止すると, 未完了のタスクはキャンセルされます.",
     "相対パスはスクリプトの作業ディレクトリを基準に解決されます. 出力パスを省略すると, 結果は種類に応じて `Movies`, `Music`, `Pictures` 内の 3-Slate Studio フォルダーに保存されます.",
     "`video.record` による画面録画と `audio.record` による録音は AutoJs6 が行うため, 本プラグインは不要です. マルチトラックの合成には `video.compose` を使います. 形式はタイムライン編集のプロジェクトと共通です.",
-    "すべてのメソッドとオプションは AutoJs6 ドキュメントの [video](https://docs.autojs6.com/#/video) と [audio](https://docs.autojs6.com/#/audio) の章を参照してください."
+    "すべてのメソッドとオプションは AutoJs6 ドキュメントの [video](https://supermonster003.github.io/AutoJs6-Documentation/#/video) と [audio](https://supermonster003.github.io/AutoJs6-Documentation/#/audio) の章を参照してください."
   ],
   "instruction_h3_requirements": "動作要件",
   "instruction_requirements": [
@@ -331,5 +331,5 @@
       "a": "アプリは, 自分が再生する音声を他のアプリにキャプチャさせないように設定できます. そうしたアプリは内部音声では無音になるので, 録音するには \"マイク\" を使ってください."
     }
   ],
-  "instruction_p_more": "画面, 権限, 同等のスクリプトの詳細は AutoJs6 ドキュメントの [3-Slate Studio](https://docs.autojs6.com/#/threeSlateStudio) の章を参照してください."
+  "instruction_p_more": "画面, 権限, 同等のスクリプトの詳細は AutoJs6 ドキュメントの [3-Slate Studio](https://supermonster003.github.io/AutoJs6-Documentation/#/threeSlateStudio) の章を参照してください."
 }

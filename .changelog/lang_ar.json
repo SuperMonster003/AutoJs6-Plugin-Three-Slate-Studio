@@ -22,7 +22,7 @@
       "released_date": "2026/11/08",
       "hint": [
         "تتطلب معالجة الوسائط عبر video / audio في السكربتات AutoJs6 {{ required_host_version_name }} (الإصدار الداخلي {{ required_host_version_code }}) أو أحدث; ولا تعتمد شاشات الإضافة ومحرر الخط الزمني ومسجل Studio على AutoJs6",
-        "واجهة السكربتات موصوفة في فصلي [video](https://docs.autojs6.com/#/video) و [audio](https://docs.autojs6.com/#/audio) من توثيق AutoJs6"
+        "واجهة السكربتات موصوفة في فصلي [video](https://supermonster003.github.io/AutoJs6-Documentation/#/video) و [audio](https://supermonster003.github.io/AutoJs6-Documentation/#/audio) من توثيق AutoJs6"
       ],
       "feature": [
         "معالجة الفيديو: القص والدمج والسرعة (0.25x - 8x) وتغيير الحجم والتدوير والاقتطاع والقلب وعلامات مائية نصية أو صورية واستخراج المسار الصوتي أو إزالته وإعادة الترميز (H.264, أو H.265 إذا دعمه الجهاز)",

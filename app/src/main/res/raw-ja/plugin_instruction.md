@@ -45,7 +45,7 @@ console.log(flac.path, flac.durationMillis);
 - 加工メソッドにはすべて Promise を返す `Async` 形式 (例: `video.trimAsync`) があり, 同期形式は UI スレッドで呼び出せません. スクリプトを停止すると, 未完了のタスクはキャンセルされます.
 - 相対パスはスクリプトの作業ディレクトリを基準に解決されます. 出力パスを省略すると, 結果は種類に応じて `Movies`, `Music`, `Pictures` 内の 3-Slate Studio フォルダーに保存されます.
 - `video.record` による画面録画と `audio.record` による録音は AutoJs6 が行うため, 本プラグインは不要です. マルチトラックの合成には `video.compose` を使います. 形式はタイムライン編集のプロジェクトと共通です.
-- すべてのメソッドとオプションは AutoJs6 ドキュメントの [video](https://docs.autojs6.com/#/video) と [audio](https://docs.autojs6.com/#/audio) の章を参照してください.
+- すべてのメソッドとオプションは AutoJs6 ドキュメントの [video](https://supermonster003.github.io/AutoJs6-Documentation/#/video) と [audio](https://supermonster003.github.io/AutoJs6-Documentation/#/audio) の章を参照してください.
 
 ### 動作要件
 
@@ -73,4 +73,4 @@ console.log(flac.path, flac.durationMillis);
 
 アプリは, 自分が再生する音声を他のアプリにキャプチャさせないように設定できます. そうしたアプリは内部音声では無音になるので, 録音するには "マイク" を使ってください.
 
-画面, 権限, 同等のスクリプトの詳細は AutoJs6 ドキュメントの [3-Slate Studio](https://docs.autojs6.com/#/threeSlateStudio) の章を参照してください.
+画面, 権限, 同等のスクリプトの詳細は AutoJs6 ドキュメントの [3-Slate Studio](https://supermonster003.github.io/AutoJs6-Documentation/#/threeSlateStudio) の章を参照してください.

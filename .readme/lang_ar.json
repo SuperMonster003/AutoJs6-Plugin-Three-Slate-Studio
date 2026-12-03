@@ -47,7 +47,7 @@
     "لاستخدام طرق المعالجة في `video` و `audio` داخل السكربتات, استخدم AutoJs6 {{ required_host_version_name }} (الإصدار الداخلي {{ required_host_version_code }}) أو أحدث وفعّل الإضافة في مركز الإضافات."
   ],
   "p_usage_note": "تدعم الإضافة الأجهزة التي تعمل بنظام Android {{ min_android_version }} (API {{ android_min_sdk }}) أو أحدث. مكتبتها الأصلية الوحيدة تأتي من Jetpack Compose وهي محاذاة على صفحات ذاكرة بحجم 16 KB, لذا تخدم حزمة واحدة جميع واجهات ABI.",
-  "p_script_api_intro": "تستخدم السكربتات هذه الميزات عبر الوحدتين العامتين `video` و `audio` (ويمكن كتابتهما أيضا `$video` و `$audio`) (يصف توثيق AutoJs6 الخاص بـ [video](https://docs.autojs6.com/#/video) و [audio](https://docs.autojs6.com/#/audio) كل طريقة وخيار)",
+  "p_script_api_intro": "تستخدم السكربتات هذه الميزات عبر الوحدتين العامتين `video` و `audio` (ويمكن كتابتهما أيضا `$video` و `$audio`) (يصف توثيق AutoJs6 الخاص بـ [video](https://supermonster003.github.io/AutoJs6-Documentation/#/video) و [audio](https://supermonster003.github.io/AutoJs6-Documentation/#/audio) كل طريقة وخيار)",
   "api_points": [
     "لكل طريقة معالجة صيغة متزامنة تنتظر حتى الانتهاء وصيغة `xxxAsync` تعيد Promise; تبلغ `options.onProgress(progress)` عن `percent` و `stage` و `etaMillis`, وإيقاف السكربت يلغي مهامه.",
     "عند حذف `output` تُحفظ مقاطع الفيديو في `Movies/3-Slate Studio/` والصوت في `Music/3-Slate Studio/` والإطارات والصور المصغرة و GIF في `Pictures/3-Slate Studio/`, باسم يتكون من المصدر والعملية والوقت; وتحمل النتائج المسار الفعلي ومعلومات الوسائط وتُسجَّل في مكتبة الوسائط.",
@@ -302,7 +302,7 @@
     "لكل طريقة معالجة أيضا شكل `Async` يعيد Promise, مثل `video.trimAsync`; ولا يمكن استدعاء الأشكال المتزامنة على خيط واجهة المستخدم. وإيقاف السكربت يلغي مهامه غير المكتملة.",
     "تحل المسارات النسبية بالنسبة إلى مجلد عمل السكربت. وعند حذف مسار الإخراج تحفظ النتائج حسب نوعها في مجلد ⁨3-Slate Studio⁩ داخل `Movies` أو `Music` أو `Pictures`.",
     "يتولى AutoJs6 تسجيل الشاشة عبر `video.record` وتسجيل الصوت عبر `audio.record`, فلا يحتاجان إلى هذه الإضافة; وتستخدم التركيبات متعددة المسارات `video.compose`, الذي يشترك في صيغة المشروع مع المونتاج على المخطط الزمني.",
-    "جميع الطرق والخيارات موضحة في قسمي [video](https://docs.autojs6.com/#/video) و[audio](https://docs.autojs6.com/#/audio) من وثائق AutoJs6."
+    "جميع الطرق والخيارات موضحة في قسمي [video](https://supermonster003.github.io/AutoJs6-Documentation/#/video) و[audio](https://supermonster003.github.io/AutoJs6-Documentation/#/audio) من وثائق AutoJs6."
   ],
   "instruction_h3_requirements": "المتطلبات",
   "instruction_requirements": [
@@ -331,5 +331,5 @@
       "a": "يمكن للتطبيق أن يمنع التطبيقات الأخرى من التقاط الصوت الذي يشغله, وتبقى هذه التطبيقات صامتة في الصوت الداخلي. لتسجيل هذه الأصوات استخدم \"الميكروفون\"."
     }
   ],
-  "instruction_p_more": "تفاصيل الشاشات والأذونات والسكربتات المكافئة موجودة في قسم [⁨3-Slate Studio⁩](https://docs.autojs6.com/#/threeSlateStudio) من وثائق AutoJs6."
+  "instruction_p_more": "تفاصيل الشاشات والأذونات والسكربتات المكافئة موجودة في قسم [⁨3-Slate Studio⁩](https://supermonster003.github.io/AutoJs6-Documentation/#/threeSlateStudio) من وثائق AutoJs6."
 }

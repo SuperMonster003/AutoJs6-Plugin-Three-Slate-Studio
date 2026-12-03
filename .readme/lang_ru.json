@@ -47,7 +47,7 @@
     "Чтобы использовать методы обработки `video` и `audio` в скриптах, используйте AutoJs6 {{ required_host_version_name }} (внутренняя сборка {{ required_host_version_code }}) или новее и включите плагин в центре плагинов."
   ],
   "p_usage_note": "Плагин поддерживает устройства с Android {{ min_android_version }} (API {{ android_min_sdk }}) и новее. Его единственная нативная библиотека входит в Jetpack Compose и выровнена по страницам памяти 16 KB, поэтому один пакет подходит для всех ABI.",
-  "p_script_api_intro": "Скрипты используют эти возможности через глобальные модули `video` и `audio` (также доступны как `$video` и `$audio`) (все методы и параметры описаны в документации AutoJs6 по [video](https://docs.autojs6.com/#/video) и [audio](https://docs.autojs6.com/#/audio))",
+  "p_script_api_intro": "Скрипты используют эти возможности через глобальные модули `video` и `audio` (также доступны как `$video` и `$audio`) (все методы и параметры описаны в документации AutoJs6 по [video](https://supermonster003.github.io/AutoJs6-Documentation/#/video) и [audio](https://supermonster003.github.io/AutoJs6-Documentation/#/audio))",
   "api_points": [
     "У каждого метода обработки есть блокирующая форма и форма `xxxAsync`, возвращающая Promise; `options.onProgress(progress)` сообщает `percent`, `stage` и `etaMillis`, а остановка скрипта отменяет его задачи.",
     "Если `output` не указан, видео сохраняется в `Movies/3-Slate Studio/`, аудио - в `Music/3-Slate Studio/`, а кадры, миниатюры и GIF - в `Pictures/3-Slate Studio/`, с именем из исходного файла, операции и времени; результаты содержат фактический путь и сведения о медиа и регистрируются в медиатеке.",
@@ -302,7 +302,7 @@
     "У каждого метода обработки есть форма `Async`, возвращающая Promise, например `video.trimAsync`; синхронные формы нельзя вызывать в потоке UI. Остановка скрипта отменяет его незавершённые задачи.",
     "Относительные пути разрешаются относительно рабочего каталога скрипта. Если выходной путь не указан, результаты по типу сохраняются в папку 3-Slate Studio внутри `Movies`, `Music` или `Pictures`.",
     "Запись экрана через `video.record` и запись звука через `audio.record` выполняет сам AutoJs6, этот плагин для них не нужен; многодорожечные композиции создаются через `video.compose`, формат проекта которого совпадает с монтажом на шкале времени.",
-    "Все методы и параметры описаны в разделах [video](https://docs.autojs6.com/#/video) и [audio](https://docs.autojs6.com/#/audio) документации AutoJs6."
+    "Все методы и параметры описаны в разделах [video](https://supermonster003.github.io/AutoJs6-Documentation/#/video) и [audio](https://supermonster003.github.io/AutoJs6-Documentation/#/audio) документации AutoJs6."
   ],
   "instruction_h3_requirements": "Требования",
   "instruction_requirements": [
@@ -331,5 +331,5 @@
       "a": "Приложение может запретить другим приложениям захватывать воспроизводимый им звук, и такие приложения записываются без звука. Чтобы записать эти звуки, используйте \"Микрофон\"."
     }
   ],
-  "instruction_p_more": "Подробнее об экранах, разрешениях и эквивалентных скриптах - в разделе [3-Slate Studio](https://docs.autojs6.com/#/threeSlateStudio) документации AutoJs6."
+  "instruction_p_more": "Подробнее об экранах, разрешениях и эквивалентных скриптах - в разделе [3-Slate Studio](https://supermonster003.github.io/AutoJs6-Documentation/#/threeSlateStudio) документации AutoJs6."
 }

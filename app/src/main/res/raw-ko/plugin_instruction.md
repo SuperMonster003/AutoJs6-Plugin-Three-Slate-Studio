@@ -45,7 +45,7 @@ console.log(flac.path, flac.durationMillis);
 - 모든 가공 메서드에는 Promise를 반환하는 `Async` 형태 (예: `video.trimAsync`)가 있으며, 동기 형태는 UI 스레드에서 호출할 수 없습니다. 스크립트를 중지하면 완료되지 않은 작업이 취소됩니다.
 - 상대 경로는 스크립트의 작업 디렉터리를 기준으로 해석됩니다. 출력 경로를 생략하면 결과는 종류에 따라 `Movies`, `Music`, `Pictures` 안의 3-Slate Studio 폴더에 저장됩니다.
 - `video.record`를 통한 화면 녹화와 `audio.record`를 통한 녹음은 AutoJs6가 수행하므로 이 플러그인이 필요하지 않습니다. 멀티트랙 합성에는 `video.compose`를 사용하며, 타임라인 편집과 같은 프로젝트 형식을 씁니다.
-- 모든 메서드와 옵션은 AutoJs6 문서의 [video](https://docs.autojs6.com/#/video) 및 [audio](https://docs.autojs6.com/#/audio) 장을 참고하세요.
+- 모든 메서드와 옵션은 AutoJs6 문서의 [video](https://supermonster003.github.io/AutoJs6-Documentation/#/video) 및 [audio](https://supermonster003.github.io/AutoJs6-Documentation/#/audio) 장을 참고하세요.
 
 ### 요구 사항
 
@@ -73,4 +73,4 @@ console.log(flac.path, flac.durationMillis);
 
 앱은 자신이 재생하는 소리를 다른 앱이 캡처하지 못하도록 막을 수 있으며, 이런 앱은 내부 오디오에서 무음으로 녹음됩니다. 이런 소리를 녹음하려면 "마이크"를 사용하세요.
 
-화면, 권한, 동등한 스크립트에 대한 자세한 내용은 AutoJs6 문서의 [3-Slate Studio](https://docs.autojs6.com/#/threeSlateStudio) 장을 참고하세요.
+화면, 권한, 동등한 스크립트에 대한 자세한 내용은 AutoJs6 문서의 [3-Slate Studio](https://supermonster003.github.io/AutoJs6-Documentation/#/threeSlateStudio) 장을 참고하세요.

@@ -22,7 +22,7 @@
 ###### 2026/11/08
 
 * `힌트` 스크립트에서 video / audio의 처리 메서드를 쓰려면 AutoJs6 6.8.1 (내부 빌드 6641) 이상이 필요합니다. 플러그인 화면, 타임라인 편집기, Studio 녹음기는 AutoJs6에 의존하지 않습니다
-* `힌트` 스크립트 API는 AutoJs6 문서의 [video](https://docs.autojs6.com/#/video)와 [audio](https://docs.autojs6.com/#/audio) 장을 참고하세요
+* `힌트` 스크립트 API는 AutoJs6 문서의 [video](https://supermonster003.github.io/AutoJs6-Documentation/#/video)와 [audio](https://supermonster003.github.io/AutoJs6-Documentation/#/audio) 장을 참고하세요
 * `기능` 동영상 처리: 자르기, 이어 붙이기, 속도 변경 (0.25 - 8배), 크기 조정, 회전, 잘라내기, 뒤집기, 텍스트나 이미지 워터마크, 오디오 트랙 추출과 제거, 트랜스코딩 (H.264, 기기가 지원하면 H.265)
 * `기능` 프레임, 썸네일, GIF: PNG / JPG 파일 또는 Image 객체로 얻기, 내장 GIF 인코더 (팔레트, 디더링, 반복)
 * `기능` 오디오 처리: 자르기, 이어 붙이기, 믹스 (클리핑될 때 자동으로 줄임), 볼륨과 페이드, 속도 변경, M4A / WAV / FLAC / OGG로 변환 (OGG는 Android 10 이상)

@@ -22,7 +22,7 @@
       "released_date": "2026/11/08",
       "hint": [
         "Для обработки медиа через video / audio в скриптах нужен AutoJs6 {{ required_host_version_name }} (внутренняя сборка {{ required_host_version_code }}) или новее; экраны плагина, редактор таймлайна и рекордер Studio от AutoJs6 не зависят",
-        "Скриптовый API описан в разделах [video](https://docs.autojs6.com/#/video) и [audio](https://docs.autojs6.com/#/audio) документации AutoJs6"
+        "Скриптовый API описан в разделах [video](https://supermonster003.github.io/AutoJs6-Documentation/#/video) и [audio](https://supermonster003.github.io/AutoJs6-Documentation/#/audio) документации AutoJs6"
       ],
       "feature": [
         "Обработка видео: обрезка, склейка, скорость (0.25x - 8x), масштабирование, поворот, кадрирование и отражение, текстовые или графические водяные знаки, извлечение или удаление звуковой дорожки и перекодирование (H.264 или H.265, если устройство его поддерживает)",

@@ -22,7 +22,7 @@
 ###### 2026/11/08
 
 * `提示` 在脚本中使用 video / audio 的加工方法需要 AutoJs6 6.8.1 (内部版本号 6641) 或更高版本; 插件界面, 时间线剪辑器与 Studio 录音不依赖 AutoJs6
-* `提示` 脚本 API 参阅 AutoJs6 文档的 [video](https://docs.autojs6.com/#/video) 与 [audio](https://docs.autojs6.com/#/audio) 章节
+* `提示` 脚本 API 参阅 AutoJs6 文档的 [video](https://supermonster003.github.io/AutoJs6-Documentation/#/video) 与 [audio](https://supermonster003.github.io/AutoJs6-Documentation/#/audio) 章节
 * `新增` 视频加工: 裁剪, 拼接, 变速 (0.25 - 8 倍), 缩放, 旋转, 裁切与翻转, 文字或图片水印, 抽取或去除音轨, 转码 (H.264, 设备支持时可选 H.265)
 * `新增` 抽帧, 缩略图与 GIF: 保存为 PNG / JPG 文件或返回 Image 对象, 内置 GIF 编码器 (调色板, 抖动, 循环)
 * `新增` 音频加工: 裁剪, 拼接, 混音 (会削波时自动缩放), 音量与淡入淡出, 变速, 转换为 M4A / WAV / FLAC / OGG (OGG 需要 Android 10+)

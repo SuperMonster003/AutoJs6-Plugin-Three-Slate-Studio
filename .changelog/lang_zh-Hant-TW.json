@@ -22,7 +22,7 @@
       "released_date": "2026/11/08",
       "hint": [
         "在指令碼中使用 video / audio 的處理方法需要 AutoJs6 {{ required_host_version_name }} (內部版本號 {{ required_host_version_code }}) 或更新版本; 外掛畫面, 時間軸剪輯器與 Studio 錄音不依賴 AutoJs6",
-        "指令碼 API 請參閱 AutoJs6 文件的 [video](https://docs.autojs6.com/#/video) 與 [audio](https://docs.autojs6.com/#/audio) 章節"
+        "指令碼 API 請參閱 AutoJs6 文件的 [video](https://supermonster003.github.io/AutoJs6-Documentation/#/video) 與 [audio](https://supermonster003.github.io/AutoJs6-Documentation/#/audio) 章節"
       ],
       "feature": [
         "影片處理: 裁剪, 串接, 變速 (0.25 - 8 倍), 縮放, 旋轉, 裁切與翻轉, 文字或圖片浮水印, 擷取或移除音軌, 轉碼 (H.264, 裝置支援時可選 H.265)",

@@ -93,7 +93,7 @@
 
 ******
 
-腳本透過全域模組 `video` 與 `audio` (也可寫作 `$video` 與 `$audio`) 使用這些功能 (所有方法與選項見 AutoJs6 文檔的 [video](https://docs.autojs6.com/#/video) 與 [audio](https://docs.autojs6.com/#/audio) 章節):
+腳本透過全域模組 `video` 與 `audio` (也可寫作 `$video` 與 `$audio`) 使用這些功能 (所有方法與選項見 AutoJs6 文檔的 [video](https://supermonster003.github.io/AutoJs6-Documentation/#/video) 與 [audio](https://supermonster003.github.io/AutoJs6-Documentation/#/audio) 章節):
 
 ```javascript
 let a = video.trim("/sdcard/Movies/a.mp4", { start: 0, end: 5000 });
@@ -298,7 +298,7 @@ _2026/11/20_
 _2026/11/08_
 
 - `提示` 在腳本中使用 video / audio 的處理方法需要 AutoJs6 6.8.1 (內部版本號 6641) 或更新版本; 插件畫面, 時間線剪輯器與 Studio 錄音不依賴 AutoJs6
-- `提示` 腳本 API 參閱 AutoJs6 文檔的 [video](https://docs.autojs6.com/#/video) 與 [audio](https://docs.autojs6.com/#/audio) 章節
+- `提示` 腳本 API 參閱 AutoJs6 文檔的 [video](https://supermonster003.github.io/AutoJs6-Documentation/#/video) 與 [audio](https://supermonster003.github.io/AutoJs6-Documentation/#/audio) 章節
 - `新增` 影片處理: 剪裁, 拼接, 變速 (0.25 - 8 倍), 縮放, 旋轉, 裁切與翻轉, 文字或圖片水印, 擷取或移除音軌, 轉碼 (H.264, 裝置支援時可選 H.265)
 - `新增` 影格, 縮圖與 GIF: 儲存為 PNG / JPG 檔案或傳回 Image 物件, 內置 GIF 編碼器 (調色盤, 抖色, 循環)
 - `新增` 音訊處理: 剪裁, 拼接, 混音 (會削波時自動縮放), 音量與淡入淡出, 變速, 轉換為 M4A / WAV / FLAC / OGG (OGG 需要 Android 10+)

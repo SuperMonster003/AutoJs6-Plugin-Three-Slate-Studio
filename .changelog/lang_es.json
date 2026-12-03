@@ -22,7 +22,7 @@
       "released_date": "2026/11/08",
       "hint": [
         "Procesar medios con video / audio en scripts requiere AutoJs6 {{ required_host_version_name }} (compilación interna {{ required_host_version_code }}) o posterior; las pantallas del complemento, el editor de línea de tiempo y la grabadora de Studio no dependen de AutoJs6",
-        "La API de script se describe en los capítulos [video](https://docs.autojs6.com/#/video) y [audio](https://docs.autojs6.com/#/audio) de la documentación de AutoJs6"
+        "La API de script se describe en los capítulos [video](https://supermonster003.github.io/AutoJs6-Documentation/#/video) y [audio](https://supermonster003.github.io/AutoJs6-Documentation/#/audio) de la documentación de AutoJs6"
       ],
       "feature": [
         "Procesamiento de vídeo: recorte, unión, velocidad (0.25x - 8x), escalado, giro, encuadre y volteo, marcas de agua de texto o imagen, extracción o eliminación de la pista de audio y transcodificación (H.264, o H.265 si el dispositivo lo admite)",

@@ -22,7 +22,7 @@
       "released_date": "2026/11/08",
       "hint": [
         "在脚本中使用 video / audio 的加工方法需要 AutoJs6 {{ required_host_version_name }} (内部版本号 {{ required_host_version_code }}) 或更高版本; 插件界面, 时间线剪辑器与 Studio 录音不依赖 AutoJs6",
-        "脚本 API 参阅 AutoJs6 文档的 [video](https://docs.autojs6.com/#/video) 与 [audio](https://docs.autojs6.com/#/audio) 章节"
+        "脚本 API 参阅 AutoJs6 文档的 [video](https://supermonster003.github.io/AutoJs6-Documentation/#/video) 与 [audio](https://supermonster003.github.io/AutoJs6-Documentation/#/audio) 章节"
       ],
       "feature": [
         "视频加工: 裁剪, 拼接, 变速 (0.25 - 8 倍), 缩放, 旋转, 裁切与翻转, 文字或图片水印, 抽取或去除音轨, 转码 (H.264, 设备支持时可选 H.265)",

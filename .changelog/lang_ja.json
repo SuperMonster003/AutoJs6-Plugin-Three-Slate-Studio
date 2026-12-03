@@ -22,7 +22,7 @@
       "released_date": "2026/11/08",
       "hint": [
         "スクリプトで video / audio の処理メソッドを使うには AutoJs6 {{ required_host_version_name }} (内部バージョン {{ required_host_version_code }}) 以降が必要です. プラグインの画面, タイムラインエディター, Studio レコーダーは AutoJs6 に依存しません",
-        "スクリプト API は AutoJs6 のドキュメントの [video](https://docs.autojs6.com/#/video) と [audio](https://docs.autojs6.com/#/audio) の章を参照してください"
+        "スクリプト API は AutoJs6 のドキュメントの [video](https://supermonster003.github.io/AutoJs6-Documentation/#/video) と [audio](https://supermonster003.github.io/AutoJs6-Documentation/#/audio) の章を参照してください"
       ],
       "feature": [
         "動画の処理: トリミング, 結合, 速度変更 (0.25 - 8 倍), 拡大縮小, 回転, 切り抜き, 反転, テキストや画像の透かし, 音声トラックの抽出と削除, トランスコード (H.264, 端末が対応していれば H.265)",

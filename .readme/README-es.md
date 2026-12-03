@@ -93,7 +93,7 @@ Estas capturas proceden de teléfonos con Android 12 y 13, con el tema claro y l
 
 ******
 
-Los scripts usan estas funciones mediante los módulos globales `video` y `audio` (también disponibles como `$video` y `$audio`) (la documentación de AutoJs6 de [video](https://docs.autojs6.com/#/video) y [audio](https://docs.autojs6.com/#/audio) describe cada método y opción):
+Los scripts usan estas funciones mediante los módulos globales `video` y `audio` (también disponibles como `$video` y `$audio`) (la documentación de AutoJs6 de [video](https://supermonster003.github.io/AutoJs6-Documentation/#/video) y [audio](https://supermonster003.github.io/AutoJs6-Documentation/#/audio) describe cada método y opción):
 
 ```javascript
 let a = video.trim("/sdcard/Movies/a.mp4", { start: 0, end: 5000 });
@@ -298,7 +298,7 @@ _2026/11/20_
 _2026/11/08_
 
 - `Aviso` Procesar medios con video / audio en scripts requiere AutoJs6 6.8.1 (compilación interna 6641) o posterior; las pantallas del complemento, el editor de línea de tiempo y la grabadora de Studio no dependen de AutoJs6
-- `Aviso` La API de script se describe en los capítulos [video](https://docs.autojs6.com/#/video) y [audio](https://docs.autojs6.com/#/audio) de la documentación de AutoJs6
+- `Aviso` La API de script se describe en los capítulos [video](https://supermonster003.github.io/AutoJs6-Documentation/#/video) y [audio](https://supermonster003.github.io/AutoJs6-Documentation/#/audio) de la documentación de AutoJs6
 - `Función` Procesamiento de vídeo: recorte, unión, velocidad (0.25x - 8x), escalado, giro, encuadre y volteo, marcas de agua de texto o imagen, extracción o eliminación de la pista de audio y transcodificación (H.264, o H.265 si el dispositivo lo admite)
 - `Función` Fotogramas, miniaturas y GIF: archivos PNG / JPG u objetos Image, y un codificador GIF integrado (paleta, tramado, bucle)
 - `Función` Procesamiento de audio: recorte, unión, mezcla (reducida automáticamente si saturaría), volumen y fundidos, velocidad y conversión a M4A / WAV / FLAC / OGG (OGG requiere Android 10+)

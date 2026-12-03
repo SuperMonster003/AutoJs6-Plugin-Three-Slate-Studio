@@ -22,7 +22,7 @@
       "released_date": "2026/11/08",
       "hint": [
         "Traiter des médias avec video / audio dans les scripts nécessite AutoJs6 {{ required_host_version_name }} (version interne {{ required_host_version_code }}) ou ultérieure; les écrans du plugin, l'éditeur de timeline et l'enregistreur Studio ne dépendent pas d'AutoJs6",
-        "L'API de script est décrite dans les chapitres [video](https://docs.autojs6.com/#/video) et [audio](https://docs.autojs6.com/#/audio) de la documentation d'AutoJs6"
+        "L'API de script est décrite dans les chapitres [video](https://supermonster003.github.io/AutoJs6-Documentation/#/video) et [audio](https://supermonster003.github.io/AutoJs6-Documentation/#/audio) de la documentation d'AutoJs6"
       ],
       "feature": [
         "Traitement vidéo: découpe, assemblage, vitesse (0.25x - 8x), redimensionnement, rotation, recadrage et retournement, filigranes texte ou image, extraction ou suppression de la piste audio, et transcodage (H.264, ou H.265 si l'appareil le prend en charge)",

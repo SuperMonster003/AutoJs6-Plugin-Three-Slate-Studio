@@ -22,7 +22,7 @@
       "released_date": "2026/11/08",
       "hint": [
         "스크립트에서 video / audio의 처리 메서드를 쓰려면 AutoJs6 {{ required_host_version_name }} (내부 빌드 {{ required_host_version_code }}) 이상이 필요합니다. 플러그인 화면, 타임라인 편집기, Studio 녹음기는 AutoJs6에 의존하지 않습니다",
-        "스크립트 API는 AutoJs6 문서의 [video](https://docs.autojs6.com/#/video)와 [audio](https://docs.autojs6.com/#/audio) 장을 참고하세요"
+        "스크립트 API는 AutoJs6 문서의 [video](https://supermonster003.github.io/AutoJs6-Documentation/#/video)와 [audio](https://supermonster003.github.io/AutoJs6-Documentation/#/audio) 장을 참고하세요"
       ],
       "feature": [
         "동영상 처리: 자르기, 이어 붙이기, 속도 변경 (0.25 - 8배), 크기 조정, 회전, 잘라내기, 뒤집기, 텍스트나 이미지 워터마크, 오디오 트랙 추출과 제거, 트랜스코딩 (H.264, 기기가 지원하면 H.265)",

@@ -22,7 +22,7 @@
       "released_date": "2026/11/08",
       "hint": [
         "Processing media with video / audio in scripts needs AutoJs6 {{ required_host_version_name }} (internal build {{ required_host_version_code }}) or later; the plugin screens, the timeline editor and the Studio recorder do not depend on AutoJs6",
-        "See the [video](https://docs.autojs6.com/#/video) and [audio](https://docs.autojs6.com/#/audio) chapters of the AutoJs6 documentation for the script API"
+        "See the [video](https://supermonster003.github.io/AutoJs6-Documentation/#/video) and [audio](https://supermonster003.github.io/AutoJs6-Documentation/#/audio) chapters of the AutoJs6 documentation for the script API"
       ],
       "feature": [
         "Video processing: trim, join, speed (0.25x - 8x), scale, rotate, crop and flip, text or image watermarks, audio track extraction or removal, and transcoding (H.264, or H.265 where the device supports it)",

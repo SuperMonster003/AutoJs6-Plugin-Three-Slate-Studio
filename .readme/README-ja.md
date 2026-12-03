@@ -93,7 +93,7 @@
 
 ******
 
-スクリプトはグローバルモジュール `video` と `audio` (`$video` と `$audio` とも書けます) からこれらの機能を使います (すべてのメソッドとオプションは AutoJs6 のドキュメントの [video](https://docs.autojs6.com/#/video) と [audio](https://docs.autojs6.com/#/audio) にあります):
+スクリプトはグローバルモジュール `video` と `audio` (`$video` と `$audio` とも書けます) からこれらの機能を使います (すべてのメソッドとオプションは AutoJs6 のドキュメントの [video](https://supermonster003.github.io/AutoJs6-Documentation/#/video) と [audio](https://supermonster003.github.io/AutoJs6-Documentation/#/audio) にあります):
 
 ```javascript
 let a = video.trim("/sdcard/Movies/a.mp4", { start: 0, end: 5000 });
@@ -298,7 +298,7 @@ _2026/11/20_
 _2026/11/08_
 
 - `ヒント` スクリプトで video / audio の処理メソッドを使うには AutoJs6 6.8.1 (内部バージョン 6641) 以降が必要です. プラグインの画面, タイムラインエディター, Studio レコーダーは AutoJs6 に依存しません
-- `ヒント` スクリプト API は AutoJs6 のドキュメントの [video](https://docs.autojs6.com/#/video) と [audio](https://docs.autojs6.com/#/audio) の章を参照してください
+- `ヒント` スクリプト API は AutoJs6 のドキュメントの [video](https://supermonster003.github.io/AutoJs6-Documentation/#/video) と [audio](https://supermonster003.github.io/AutoJs6-Documentation/#/audio) の章を参照してください
 - `機能` 動画の処理: トリミング, 結合, 速度変更 (0.25 - 8 倍), 拡大縮小, 回転, 切り抜き, 反転, テキストや画像の透かし, 音声トラックの抽出と削除, トランスコード (H.264, 端末が対応していれば H.265)
 - `機能` フレーム, サムネイル, GIF: PNG / JPG ファイルまたは Image オブジェクトとして取得, 内蔵 GIF エンコーダー (パレット, ディザリング, ループ)
 - `機能` 音声の処理: トリミング, 結合, ミックス (クリップする場合は自動で縮小), 音量とフェード, 速度変更, M4A / WAV / FLAC / OGG への変換 (OGG は Android 10 以降)

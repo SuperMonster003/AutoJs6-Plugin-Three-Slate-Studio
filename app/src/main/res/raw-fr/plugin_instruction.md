@@ -45,7 +45,7 @@ console.log(flac.path, flac.durationMillis);
 - Chaque méthode de traitement a aussi une forme `Async` qui renvoie une Promise, par exemple `video.trimAsync`; les formes synchrones ne peuvent pas être appelées sur le thread UI. Arrêter un script annule ses tâches non terminées.
 - Les chemins relatifs sont résolus par rapport au répertoire de travail du script. Sans chemin de sortie, les résultats sont enregistrés selon leur type dans le dossier 3-Slate Studio de `Movies`, `Music` ou `Pictures`.
 - L'enregistrement de l'écran avec `video.record` et l'enregistrement audio avec `audio.record` sont assurés par AutoJs6 et ne nécessitent pas ce plugin; les compositions multipistes utilisent `video.compose`, qui partage le format de projet du montage sur timeline.
-- Toutes les méthodes et options sont décrites dans les sections [video](https://docs.autojs6.com/#/video) et [audio](https://docs.autojs6.com/#/audio) de la documentation AutoJs6.
+- Toutes les méthodes et options sont décrites dans les sections [video](https://supermonster003.github.io/AutoJs6-Documentation/#/video) et [audio](https://supermonster003.github.io/AutoJs6-Documentation/#/audio) de la documentation AutoJs6.
 
 ### Prérequis
 
@@ -73,4 +73,4 @@ L'optimisation de la batterie ou les restrictions en arrière-plan peuvent retar
 
 Une application peut interdire aux autres de capturer le son qu'elle lit; elle reste alors muette dans le son interne. Utilisez "Micro" pour enregistrer ces sons.
 
-Les écrans, les autorisations et les scripts équivalents sont détaillés dans la section [3-Slate Studio](https://docs.autojs6.com/#/threeSlateStudio) de la documentation AutoJs6.
+Les écrans, les autorisations et les scripts équivalents sont détaillés dans la section [3-Slate Studio](https://supermonster003.github.io/AutoJs6-Documentation/#/threeSlateStudio) de la documentation AutoJs6.

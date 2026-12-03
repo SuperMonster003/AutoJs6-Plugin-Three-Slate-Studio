@@ -45,7 +45,7 @@ console.log(flac.path, flac.durationMillis);
 - Every processing method also has an `Async` form that returns a Promise, such as `video.trimAsync`; the synchronous forms cannot be called on the UI thread. Stopping a script cancels its unfinished tasks.
 - Relative paths are resolved against the script's working directory. When the output path is omitted, results are saved by type to the 3-Slate Studio folder in `Movies`, `Music` or `Pictures`.
 - Screen recording with `video.record` and audio recording with `audio.record` are done by AutoJs6 and do not need this plugin; multi-track compositions use `video.compose`, which shares the project format of the timeline editor.
-- See the [video](https://docs.autojs6.com/#/video) and [audio](https://docs.autojs6.com/#/audio) sections of the AutoJs6 docs for all methods and options.
+- See the [video](https://supermonster003.github.io/AutoJs6-Documentation/#/video) and [audio](https://supermonster003.github.io/AutoJs6-Documentation/#/audio) sections of the AutoJs6 docs for all methods and options.
 
 ### Requirements
 
@@ -73,4 +73,4 @@ Battery optimization or background restrictions may delay long tasks or stop rec
 
 Apps can forbid other apps from capturing the sound they play, and such apps stay silent in playback capture. Use "Microphone" to record those sounds.
 
-Details on the screens, permissions and equivalent scripts are in the [3-Slate Studio](https://docs.autojs6.com/#/threeSlateStudio) section of the AutoJs6 docs.
+Details on the screens, permissions and equivalent scripts are in the [3-Slate Studio](https://supermonster003.github.io/AutoJs6-Documentation/#/threeSlateStudio) section of the AutoJs6 docs.

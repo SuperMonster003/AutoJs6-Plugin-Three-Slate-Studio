@@ -45,7 +45,7 @@ console.log(flac.path, flac.durationMillis);
 - У каждого метода обработки есть форма `Async`, возвращающая Promise, например `video.trimAsync`; синхронные формы нельзя вызывать в потоке UI. Остановка скрипта отменяет его незавершённые задачи.
 - Относительные пути разрешаются относительно рабочего каталога скрипта. Если выходной путь не указан, результаты по типу сохраняются в папку 3-Slate Studio внутри `Movies`, `Music` или `Pictures`.
 - Запись экрана через `video.record` и запись звука через `audio.record` выполняет сам AutoJs6, этот плагин для них не нужен; многодорожечные композиции создаются через `video.compose`, формат проекта которого совпадает с монтажом на шкале времени.
-- Все методы и параметры описаны в разделах [video](https://docs.autojs6.com/#/video) и [audio](https://docs.autojs6.com/#/audio) документации AutoJs6.
+- Все методы и параметры описаны в разделах [video](https://supermonster003.github.io/AutoJs6-Documentation/#/video) и [audio](https://supermonster003.github.io/AutoJs6-Documentation/#/audio) документации AutoJs6.
 
 ### Требования
 
@@ -73,4 +73,4 @@ console.log(flac.path, flac.durationMillis);
 
 Приложение может запретить другим приложениям захватывать воспроизводимый им звук, и такие приложения записываются без звука. Чтобы записать эти звуки, используйте "Микрофон".
 
-Подробнее об экранах, разрешениях и эквивалентных скриптах - в разделе [3-Slate Studio](https://docs.autojs6.com/#/threeSlateStudio) документации AutoJs6.
+Подробнее об экранах, разрешениях и эквивалентных скриптах - в разделе [3-Slate Studio](https://supermonster003.github.io/AutoJs6-Documentation/#/threeSlateStudio) документации AutoJs6.
