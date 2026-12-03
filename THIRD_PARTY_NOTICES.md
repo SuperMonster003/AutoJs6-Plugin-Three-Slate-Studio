@@ -223,12 +223,6 @@ The plugin has no native code of its own and Media3 brings none. Jetpack Compose
 arm64-v8a, armeabi-v7a, x86_64 and x86. These four files are the only native libraries in the APK; the release build
 checks that they are stored uncompressed and that the 64-bit ones are aligned to 16 KB pages.
 
-## FFmpeg library (from 1.1.0)
-
-The FFmpeg library of version 1.1.0 is not part of this APK. It is built under the LGPL-2.1-or-later,
-downloaded on request for the device ABI and loaded at run time, and it carries its own notices and the
-location of its corresponding source (see the "FFmpeg library" section of `.readme/README-en.md`).
-
 ## Notices and license texts
 
 The full text of the Apache License 2.0 is available at https://www.apache.org/licenses/LICENSE-2.0.

@@ -42,11 +42,10 @@ class ThirdPartyNoticesTest {
     }
 
     @Test
-    fun `the notices carry the MIT text of the Checker Framework qualifiers and the FFmpeg note`() {
+    fun `the notices carry the MIT text of the Checker Framework qualifiers and no FFmpeg note`() {
         assertEquals("3.43.0", lock["org.checkerframework:checker-qual"])
         assertTrue(notices.contains("Copyright 2004-present by the Checker Framework developers"))
-        assertTrue(notices.contains("The FFmpeg library of version 1.1.0 is not part of this APK"))
-        assertTrue(notices.contains("LGPL-2.1-or-later"))
+        assertFalse("the FFmpeg library was not implemented", notices.contains("FFmpeg"))
     }
 
     private companion object {

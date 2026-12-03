@@ -61,7 +61,6 @@ El procesamiento se ejecuta en el complemento con Jetpack Media3 Transformer y l
 - Caja de herramientas: un asistente para cada función de procesamiento, con formularios que muestran los valores por defecto y los rangos; las tareas se ejecutan en una cola que muestra el progreso y el motivo de los fallos, y las tareas largas mantienen una notificación en primer plano.
 - Generación de código: cada asistente, la exportación de la línea de tiempo y la grabadora producen el script `video.*` / `audio.*` equivalente, listo para copiar o abrir como un script nuevo en AutoJs6.
 - Grabadora de Studio: graba el micrófono, el audio interno del dispositivo (Android 10 o posterior) o ambos desde las pantallas del complemento en M4A o WAV, con pausa y una grabación que continúa con la pantalla apagada.
-- Biblioteca FFmpeg (prevista para la 1.1.0): una descarga opcional que añade formatos como MP3, WebM y MKV y el renderizado completo de subtítulos ASS.
 
 ******
 
@@ -180,9 +179,9 @@ Procesamiento: las 25 operaciones de script o los 20 asistentes de la caja de he
 | GIF | Sin probar | Superado (F2, F3) | Codificador integrado, 1 - 50 fotogramas por segundo |
 | Imágenes PNG, JPG | Superado (F2, F3) | Superado (F2, F3) | Entrada: imágenes de superposición; salida: fotogramas y miniaturas |
 | Subtítulos SRT | Superado (F2, F3, F6) | Superado (F2) | Se importan en el editor de línea de tiempo o se incrustan en la imagen |
-| Subtítulos ASS (subconjunto básico) | Superado (F2) | Superado (F2, F3) | Las etiquetas no admitidas se ignoran con un aviso; el renderizado completo de ASS está previsto para la 1.1.0 |
-| MP3, AMR y otros audios | Sin probar | No disponible en la 1.0.0 | La entrada depende de los decodificadores del sistema; la salida MP3 está prevista con la biblioteca FFmpeg de la 1.1.0 |
-| WebM, MKV | Sin probar | No disponible en la 1.0.0 | Previsto con la biblioteca FFmpeg de la 1.1.0 |
+| Subtítulos ASS (subconjunto básico) | Superado (F2) | Superado (F2, F3) | Las etiquetas no admitidas se ignoran con un aviso; no se ofrece el renderizado completo de ASS |
+| MP3, AMR y otros audios | Sin probar | No disponible | La entrada depende de los decodificadores del sistema; no se ofrece salida MP3 |
+| WebM, MKV | Sin probar | No disponible | La entrada depende de los decodificadores del sistema; no se ofrece salida en estos formatos |
 
 ******
 
@@ -232,7 +231,7 @@ El complemento reduce al máximo sus permisos:
 - Entradas protegidas: el servicio de capacidad y la entrada de activación exigen el permiso de complemento de AutoJs6 (`org.autojs.permission.PLUGIN`), así que otras aplicaciones no pueden llamarlos directamente.
 - Almacenamiento: el acceso a todos los archivos solo se usa para las rutas que eligen los scripts y las pantallas de Studio; las salidas sin ruta van solo a las carpetas `3-Slate Studio` dentro de `Movies`, `Music` y `Pictures`.
 - Grabación: el micrófono y el audio interno del dispositivo solo se capturan mientras la grabadora de Studio está en marcha, con una notificación en primer plano; capturar el audio interno también requiere el consentimiento de captura de pantalla del sistema.
-- Red: la versión 1.0.0 solo busca actualizaciones; la biblioteca FFmpeg prevista (1.1.0) solo se descargará cuando usted la pida y se comprobará su SHA-256 antes de cargarla.
+- Red: solo para buscar actualizaciones.
 
 ******
 
@@ -240,9 +239,7 @@ El complemento reduce al máximo sus permisos:
 
 ******
 
-La biblioteca FFmpeg está prevista para la versión 1.1.0 y se compilará bajo LGPL-2.1-or-later. No formará parte del APK: se descargará solo para su ABI cuando usted la pida, se cargará de forma dinámica e incluirá sus propios avisos de licencia y la ubicación del código fuente correspondiente. Sin ella, todas las funciones de la 1.0.0 siguen funcionando. Los formatos y la interfaz de script de la biblioteca se describirán cuando se publique la 1.1.0.
-
-> Algunos códecs que admite FFmpeg, como H.265 / HEVC y AAC, pueden estar protegidos por patentes en algunos países o regiones. La biblioteca se ofrece solo por comodidad y no incluye ninguna licencia de patente; compruebe las normas que le correspondan antes de usarla.
+La biblioteca FFmpeg no se implementó. El complemento no incluye ni descarga FFmpeg; el audio y el video se codifican y decodifican con los códecs del sistema del dispositivo. Los formatos admitidos figuran en las tablas de compatibilidad anteriores.
 
 ******
 
@@ -270,7 +267,7 @@ native libraries: libandroidx.graphics.path.so of Jetpack Compose only (arm64-v8
 
 ******
 
-Los planes, las decisiones de diseño y el progreso se registran como lista de verificación en ROADMAP.md. Los elementos sin marcar son planes, no funciones de la versión actual.
+Los planes, las decisiones de diseño y el progreso se registran como lista de verificación en ROADMAP.md. Los elementos sin marcar no se implementaron.
 
 - [Ver ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Slate-Studio/blob/master/ROADMAP.md)
 

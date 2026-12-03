@@ -21,7 +21,7 @@
   "h3_license": "Licence",
   "h3_links": "Liens",
   "text_link_autojs6": "Projet AutoJs6",
-  "p_roadmap": "Les plans, décisions de conception et l'avancement sont suivis sous forme de liste à cocher dans ROADMAP.md. Les éléments non cochés sont des intentions, pas des fonctionnalités de la version actuelle.",
+  "p_roadmap": "Les plans, décisions de conception et l'avancement sont consignés sous forme de liste à cocher dans ROADMAP.md. Les éléments non cochés n'ont pas été implémentés.",
   "p_introduction_what": "3-Slate Studio est le plugin vidéo et audio d'AutoJs6 et aussi une application de montage qui fonctionne sans AutoJs6. Il découpe, assemble, accélère, redimensionne, fait pivoter, recadre et filigrane les vidéos, extrait des images, crée des GIF et transcode; il découpe, assemble, mixe, applique des fondus et convertit l'audio; et son éditeur de timeline multipiste combine des clips avec des transitions, des incrustations et des sous-titres.",
   "p_introduction_how": "Le traitement s'exécute dans le plugin avec Jetpack Media3 Transformer et les codecs matériels de l'appareil, si bien que l'hôte AutoJs6 reste léger. Les scripts AutoJs6 traitent les médias avec les modules globaux `video` et `audio`; l'enregistrement d'écran (`video.record`) et l'enregistrement audio (`audio.record`) sont intégrés à AutoJs6 et fonctionnent sans le plugin. Chaque écran d'outil du plugin affiche le code de script équivalent, que l'on peut copier ou ouvrir comme nouveau script dans AutoJs6.",
   "p_status_note": "La version 1.0.0 est la première version publiée. Traiter des médias dans les scripts nécessite AutoJs6 {{ required_host_version_name }} (version interne {{ required_host_version_code }}) ou ultérieure; les écrans du plugin, l'éditeur de timeline et l'enregistreur Studio ne dépendent pas d'AutoJs6.",
@@ -32,8 +32,7 @@
     "Éditeur de timeline multipiste: pistes vidéo, audio, d'incrustation et de sous-titres, 7 transitions (coupe, fondu, fondu enchaîné, glissement, volet, zoom, flou), aperçu en direct, annulation et rétablissement, et projets enregistrés au format `.slate.json`; les sous-titres gèrent l'import et l'export SRT et un sous-ensemble de base d'ASS, incrustés dans l'image à l'export.",
     "Boîte à outils: un assistant pour chaque fonction de traitement, avec des formulaires qui indiquent les valeurs par défaut et les plages; les tâches s'exécutent dans une file qui affiche la progression et la cause des échecs, et les longues tâches gardent une notification de premier plan.",
     "Génération de code: chaque assistant, l'export de la timeline et l'enregistreur produisent le script `video.*` / `audio.*` équivalent, prêt à être copié ou ouvert comme nouveau script dans AutoJs6.",
-    "Enregistreur Studio: enregistre le micro, l'audio interne de l'appareil (Android 10 ou ultérieur) ou les deux depuis les écrans du plugin, en M4A ou en WAV, avec une pause et un enregistrement qui continue écran éteint.",
-    "Bibliothèque FFmpeg (prévue pour la 1.1.0): un téléchargement facultatif qui ajoute des formats comme MP3, WebM et MKV et le rendu complet des sous-titres ASS."
+    "Enregistreur Studio: enregistre le micro, l'audio interne de l'appareil (Android 10 ou ultérieur) ou les deux depuis les écrans du plugin, en M4A ou en WAV, avec une pause et un enregistrement qui continue écran éteint."
   ],
   "h3_screenshots": "Captures D'Écran",
   "p_screenshots": "Ces captures proviennent de téléphones sous Android 12 et 13, avec le thème clair et l'interface en chinois simplifié.",
@@ -217,19 +216,19 @@
       "Sous-titres ASS (sous-ensemble de base)",
       "Réussi (F2)",
       "Réussi (F2, F3)",
-      "Les balises non prises en charge sont ignorées avec un avertissement; le rendu ASS complet est prévu pour la 1.1.0"
+      "Les balises non prises en charge sont ignorées avec un avertissement; le rendu ASS complet n'est pas fourni"
     ],
     [
       "MP3, AMR et autres formats audio",
       "Non testé",
-      "Absent de la 1.0.0",
-      "L'entrée dépend des décodeurs système de l'appareil; la sortie MP3 est prévue avec la bibliothèque FFmpeg de la 1.1.0"
+      "Non fourni",
+      "L'entrée dépend des décodeurs système de l'appareil; la sortie MP3 n'est pas fournie"
     ],
     [
       "WebM, MKV",
       "Non testé",
-      "Absent de la 1.0.0",
-      "Prévu avec la bibliothèque FFmpeg de la 1.1.0"
+      "Non fourni",
+      "L'entrée dépend des décodeurs système de l'appareil; la sortie dans ces formats n'est pas fournie"
     ]
   ],
   "faq": [
@@ -270,11 +269,10 @@
     "Entrées protégées: le service de capacité et l'entrée d'activation exigent l'autorisation de plugin d'AutoJs6 (`org.autojs.permission.PLUGIN`), les autres applications ne peuvent donc pas les appeler directement.",
     "Stockage: l'accès à tous les fichiers ne sert qu'aux chemins choisis par les scripts et les écrans Studio; les sorties sans chemin vont uniquement dans les dossiers `3-Slate Studio` sous `Movies`, `Music` et `Pictures`.",
     "Enregistrement: le micro et l'audio interne de l'appareil ne sont capturés que pendant que l'enregistreur Studio fonctionne, avec une notification de premier plan; la capture de l'audio interne exige aussi le consentement de capture d'écran du système.",
-    "Réseau: la version 1.0.0 ne fait que vérifier les mises à jour; la bibliothèque FFmpeg prévue (1.1.0) ne sera téléchargée que si vous la demandez et son SHA-256 sera vérifié avant le chargement."
+    "Réseau: uniquement pour vérifier les mises à jour."
   ],
   "h3_ffmpeg_library": "Bibliothèque FFmpeg",
-  "p_ffmpeg_library": "La bibliothèque FFmpeg est prévue pour la version 1.1.0 et sera compilée sous LGPL-2.1-or-later. Elle ne fera pas partie de l'APK: elle ne sera téléchargée pour votre ABI que lorsque vous la demanderez, sera chargée dynamiquement et sera accompagnée de ses propres mentions de licence et de l'emplacement du code source correspondant. Sans elle, toutes les fonctions de la 1.0.0 restent disponibles. Les formats et l'interface de script de la bibliothèque seront décrits à la sortie de la 1.1.0.",
-  "p_ffmpeg_patents": "Certains codecs pris en charge par FFmpeg, comme H.265 / HEVC et AAC, peuvent être couverts par des brevets dans certains pays ou régions. La bibliothèque est proposée uniquement par commodité et n'inclut aucune licence de brevet; vérifiez les règles qui vous concernent avant de l'utiliser.",
+  "p_ffmpeg_library": "La bibliothèque FFmpeg n'a pas été implémentée. Le plugin ne contient ni ne télécharge FFmpeg; l'audio et la vidéo sont encodés et décodés avec les codecs système de l'appareil. Les formats pris en charge figurent dans les tableaux de compatibilité ci-dessus.",
   "p_license": "Le code du projet est distribué sous [Mozilla Public License 2.0]({{ license_url }}). Les composants et données tiers sont répertoriés dans les mentions tierces.",
   "text_link_third_party": "Mentions tierces (THIRD_PARTY_NOTICES.md)",
   "instruction_p_what": "3-Slate Studio est une application de montage vidéo et audio qui fonctionne aussi seule, sans AutoJs6. Elle coupe, assemble, accélère et transcode les vidéos, ajoute des filigranes ou crée des GIF; elle coupe, mixe et convertit aussi l'audio, et monte plusieurs clips en une vidéo sur une timeline, avec transitions et sous-titres. Avec AutoJs6, les scripts effectuent les mêmes traitements via les modules `video` et `audio`.",

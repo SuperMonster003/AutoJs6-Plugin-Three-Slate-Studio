@@ -1,5 +1,7 @@
 # 3-Slate Studio 插件路线图
 
+> 本项目已于 2026-12 停止维护, 以下未勾选的条目没有实施.
+
 更新: 2026-10-22 (立项). 本文件是 `AutoJs6-Plugin-Three-Slate-Studio` (显示名 `3-Slate Studio`, 录屏 + 媒体加工方向, 插件选题分析 2026-10 的第 3 优先级候选) 的唯一进度与决策记录. 立项基线: 宿主 AutoJs6 `master` `63d1cb259` (2026-10-22, `VERSION_NAME` 6.8.0 未发布, `VERSION_BUILD` 4183, versionCode 5835), 宿主 Node 桥接录屏内核 `bd522f8a7` / `e8f8edb7a` (2026-10-17), 3-Macaw Speech `ROADMAP.md` 作为版式与流程模板. 2026-11-05: 维护者拍板 Q1 / Q4 / Q6 (均选推荐项) 并补充 Studio 录音需求 (Q8, D41, P4.5); 宿主基线改为公开历史重写后的 6.8.1 (附录 F).
 
 发布状态 (2026-11-08): 1.0.0 已发布并登记官方索引 (P5.4): `VERSION_NAME` 1.0.0, versionCode 33, 源码 `96c8bfe` (tag `v1.0.0`), APK `autojs6-plugin-three-slate-studio-v1.0.0-c2db405c.apk` 4,350,440 字节, CRC32 `c2db405c`, 最低宿主 6641 (6.8.1, 未公开). 下一阶段 P6 (1.1.0).
@@ -208,8 +210,8 @@ io.github.supermonster003.autojs6.plugin.three.slate.studio
 | P3 | 1.0.0 | 多轨合成: 时间线 JSON 与 `video.compose`, 转场, 字幕 | 已完成 (2026-11-07; P3.1 - P3.2 于 2026-11-06, P3.3 字幕于 2026-11-07 维护者目视通过; Q36 - Q38 返工于 2026-11-07) |
 | P4 | 1.0.0 | Studio 界面: 应用骨架, 工具箱向导, 时间线剪辑器, 代码生成与宿主入口, Studio 录音 | 已完成 (2026-11-07; P4.1 - P4.2 于 2026-11-07; frames 的脚本一侧经宿主 Q53 修复后复测 20 / 20; P4.4 于 2026-11-07 (含 Q50 (b), Q51 (b)); P4.3 于 2026-11-07 (Q3 (b) 自写预览); P4.5 于 2026-11-07 (Sony API 28 / 31 / 33 与 OnePlus ColorOS 真机通过)) |
 | P5 | 1.0.0 | 文档, 声明, 四仓库同步, 样例, 兼容矩阵, 发布与索引登记 | 已完成 (2026-11-08; P5.1 - P5.4 于 2026-11-08; 1.0.0 (versionCode 33) 已发布并登记官方索引) |
-| P6 | 1.1.0 | FFmpeg + libass 大库: 自建或选型, Shared-Assets 类别, 下载 / 校验 / 加载, 命令透传, 新格式, 完整 ASS, 发布 | 未开始 |
-| P7 | 1.2.0 | 录屏增强: 插件自持投影, 悬浮控制条与 Studio 录屏入口, Shizuku 免确认, 发布 | 未开始 |
+| P6 | 1.1.0 | FFmpeg + libass 大库: 自建或选型, Shared-Assets 类别, 下载 / 校验 / 加载, 命令透传, 新格式, 完整 ASS, 发布 | 没有实施 |
+| P7 | 1.2.0 | 录屏增强: 插件自持投影, 悬浮控制条与 Studio 录屏入口, Shizuku 免确认, 发布 | 没有实施 |
 
 依赖顺序:
 
@@ -446,7 +448,9 @@ P0 (骨架)                                  P1 (宿主) 与 P0 并行: 不同�
 
 ## P6: 1.1.0 FFmpeg + libass 大库
 
-状态: 未开始 (D4, D5, D13, D24). 设备: Samsung SM-A566B API 36 (16 KB) 必跑, 其余同 P2.
+> 本项目已于 2026-12 停止维护, 以下内容没有实施.
+
+状态: 没有实施 (D4, D5, D13, D24). 设备: Samsung SM-A566B API 36 (16 KB) 必跑, 其余同 P2.
 
 ### P6.1 FFmpeg 自建或选型 (附录 D Q5)
 
@@ -476,7 +480,9 @@ P0 (骨架)                                  P1 (宿主) 与 P0 并行: 不同�
 
 ## P7: 1.2.0 录屏增强
 
-状态: 未开始 (D2, D13). 设备: Sony API 31 / 33, Xiaomi Pad API 35, OnePlus API 35 (ColorOS 后台弹窗), Samsung API 36.
+> 本项目已于 2026-12 停止维护, 以下内容没有实施.
+
+状态: 没有实施 (D2, D13). 设备: Sony API 31 / 33, Xiaomi Pad API 35, OnePlus API 35 (ColorOS 后台弹窗), Samsung API 36.
 
 ### P7.1 插件自持投影录屏
 

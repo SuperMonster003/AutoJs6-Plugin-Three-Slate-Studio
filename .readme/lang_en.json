@@ -21,7 +21,7 @@
   "h3_license": "License",
   "h3_links": "Related links",
   "text_link_autojs6": "AutoJs6 project",
-  "p_roadmap": "Plans, design decisions and progress are tracked as a checklist in ROADMAP.md. Unchecked items are plans, not features of the current version.",
+  "p_roadmap": "Plans, design decisions and progress are recorded as a checklist in ROADMAP.md. Unchecked items were not implemented.",
   "p_introduction_what": "3-Slate Studio is the video and audio plugin of AutoJs6 and also an editing app that works without AutoJs6. It trims, joins, speeds up, scales, rotates, crops and watermarks videos, extracts frames, makes GIFs and transcodes; it trims, joins, mixes, fades and converts audio; and its multi-track timeline editor combines clips with transitions, overlays and subtitles.",
   "p_introduction_how": "Processing runs in the plugin with Jetpack Media3 Transformer and the hardware codecs of the device, so the AutoJs6 host stays small. AutoJs6 scripts process media through the global modules `video` and `audio`; screen recording (`video.record`) and audio recording (`audio.record`) are built into AutoJs6 and work without the plugin. Every tool screen of the plugin shows the equivalent script code, which can be copied or opened as a new script in AutoJs6.",
   "p_status_note": "Version 1.0.0 is the first release. Processing media in scripts needs AutoJs6 {{ required_host_version_name }} (internal build {{ required_host_version_code }}) or later; the plugin screens, the timeline editor and the Studio recorder do not depend on AutoJs6.",
@@ -32,8 +32,7 @@
     "Multi-track timeline editor: video, audio, overlay and subtitle tracks, 7 transitions (cut, fade, dissolve, slide, wipe, zoom, blur), live preview, undo and redo, and projects saved as `.slate.json`; subtitles support SRT import and export and a basic subset of ASS, burned into the picture on export.",
     "Toolbox: a wizard for every processing feature, with forms that show defaults and ranges; tasks run in a queue that shows the progress and the reason of failures, and long tasks keep a foreground notification.",
     "Code generation: every wizard, the timeline export and the recorder produce the equivalent `video.*` / `audio.*` script, ready to copy or to open as a new script in AutoJs6.",
-    "Studio recorder: record the microphone, the device audio (Android 10 and later) or both from the plugin screens as M4A or WAV, with pause, and keep recording with the screen off.",
-    "FFmpeg library (planned for 1.1.0): an optional download that adds formats such as MP3, WebM and MKV and complete ASS subtitle rendering."
+    "Studio recorder: record the microphone, the device audio (Android 10 and later) or both from the plugin screens as M4A or WAV, with pause, and keep recording with the screen off."
   ],
   "h3_screenshots": "Screenshots",
   "p_screenshots": "These screenshots come from Android 12 and 13 phones in the light theme with the Simplified Chinese interface.",
@@ -217,19 +216,19 @@
       "ASS subtitles (basic subset)",
       "Passed (F2)",
       "Passed (F2, F3)",
-      "Unsupported tags are ignored with a warning; complete ASS rendering is planned for 1.1.0"
+      "Unsupported tags are ignored with a warning; complete ASS rendering is not provided"
     ],
     [
       "MP3, AMR and other audio",
       "Not tested",
-      "Not in 1.0.0",
-      "Input depends on the system decoders of the device; MP3 output is planned with the FFmpeg library of 1.1.0"
+      "Not provided",
+      "Input depends on the system decoders of the device; MP3 output is not provided"
     ],
     [
       "WebM, MKV",
       "Not tested",
-      "Not in 1.0.0",
-      "Planned with the FFmpeg library of 1.1.0"
+      "Not provided",
+      "Input depends on the system decoders of the device; output in these formats is not provided"
     ]
   ],
   "faq": [
@@ -270,11 +269,10 @@
     "Protected entry points: the capability service and the activation entry are protected by the AutoJs6 plugin permission (`org.autojs.permission.PLUGIN`), so other apps cannot call them directly.",
     "Storage: all files access only serves the paths that scripts and the Studio screens choose; outputs without a path go only to the `3-Slate Studio` folders under `Movies`, `Music` and `Pictures`.",
     "Recording: the microphone and the device audio are captured only while the Studio recorder runs, with a foreground notification; capturing the device audio also needs the screen capture consent of the system.",
-    "Network: version 1.0.0 only checks for updates; the planned FFmpeg library (1.1.0) will be downloaded only when you ask for it and checked against its SHA-256 before it is loaded."
+    "Network: only used to check for updates."
   ],
   "h3_ffmpeg_library": "FFmpeg library",
-  "p_ffmpeg_library": "The FFmpeg library is planned for version 1.1.0 and will be built under LGPL-2.1-or-later. It will not be part of the APK: it will be downloaded for your ABI only when you ask for it, loaded dynamically, and come with its own license notices and the location of the matching source code. Without it, every 1.0.0 feature keeps working. The formats and the script interface of the library will be described when 1.1.0 is released.",
-  "p_ffmpeg_patents": "Some codecs that FFmpeg supports, such as H.265 / HEVC and AAC, may be covered by patents in some countries or regions. The library is offered for convenience only and comes with no patent license; check the rules that apply to you before you use it.",
+  "p_ffmpeg_library": "The FFmpeg library was not implemented. The plugin neither contains nor downloads FFmpeg; audio and video are encoded and decoded with the system codecs of the device. The supported formats are listed in the compatibility tables above.",
   "p_license": "The project code is licensed under the [Mozilla Public License 2.0]({{ license_url }}). Third-party components and data are listed in the third-party notices.",
   "text_link_third_party": "Third-party notices (THIRD_PARTY_NOTICES.md)",
   "instruction_p_what": "3-Slate Studio is a video and audio editing app that also works on its own without AutoJs6. It trims, joins, speeds up and transcodes videos, adds watermarks or makes GIFs; it also trims, mixes and converts audio, and edits several clips into one video on a timeline with transitions and subtitles. With AutoJs6, scripts can do the same processing through the `video` and `audio` modules.",

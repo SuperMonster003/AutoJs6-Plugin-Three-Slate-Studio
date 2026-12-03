@@ -61,7 +61,6 @@ Processing runs in the plugin with Jetpack Media3 Transformer and the hardware c
 - Toolbox: a wizard for every processing feature, with forms that show defaults and ranges; tasks run in a queue that shows the progress and the reason of failures, and long tasks keep a foreground notification.
 - Code generation: every wizard, the timeline export and the recorder produce the equivalent `video.*` / `audio.*` script, ready to copy or to open as a new script in AutoJs6.
 - Studio recorder: record the microphone, the device audio (Android 10 and later) or both from the plugin screens as M4A or WAV, with pause, and keep recording with the screen off.
-- FFmpeg library (planned for 1.1.0): an optional download that adds formats such as MP3, WebM and MKV and complete ASS subtitle rendering.
 
 ******
 
@@ -180,9 +179,9 @@ Processing: the 25 script operations or the 20 toolbox wizards; plugin screens: 
 | GIF | Not tested | Passed (F2, F3) | Built-in encoder, 1 - 50 frames per second |
 | PNG, JPG images | Passed (F2, F3) | Passed (F2, F3) | Input: overlay images; output: frames and thumbnails |
 | SRT subtitles | Passed (F2, F3, F6) | Passed (F2) | Imported into the timeline editor or burned into the picture |
-| ASS subtitles (basic subset) | Passed (F2) | Passed (F2, F3) | Unsupported tags are ignored with a warning; complete ASS rendering is planned for 1.1.0 |
-| MP3, AMR and other audio | Not tested | Not in 1.0.0 | Input depends on the system decoders of the device; MP3 output is planned with the FFmpeg library of 1.1.0 |
-| WebM, MKV | Not tested | Not in 1.0.0 | Planned with the FFmpeg library of 1.1.0 |
+| ASS subtitles (basic subset) | Passed (F2) | Passed (F2, F3) | Unsupported tags are ignored with a warning; complete ASS rendering is not provided |
+| MP3, AMR and other audio | Not tested | Not provided | Input depends on the system decoders of the device; MP3 output is not provided |
+| WebM, MKV | Not tested | Not provided | Input depends on the system decoders of the device; output in these formats is not provided |
 
 ******
 
@@ -232,7 +231,7 @@ The plugin keeps its permission surface as small as possible:
 - Protected entry points: the capability service and the activation entry are protected by the AutoJs6 plugin permission (`org.autojs.permission.PLUGIN`), so other apps cannot call them directly.
 - Storage: all files access only serves the paths that scripts and the Studio screens choose; outputs without a path go only to the `3-Slate Studio` folders under `Movies`, `Music` and `Pictures`.
 - Recording: the microphone and the device audio are captured only while the Studio recorder runs, with a foreground notification; capturing the device audio also needs the screen capture consent of the system.
-- Network: version 1.0.0 only checks for updates; the planned FFmpeg library (1.1.0) will be downloaded only when you ask for it and checked against its SHA-256 before it is loaded.
+- Network: only used to check for updates.
 
 ******
 
@@ -240,9 +239,7 @@ The plugin keeps its permission surface as small as possible:
 
 ******
 
-The FFmpeg library is planned for version 1.1.0 and will be built under LGPL-2.1-or-later. It will not be part of the APK: it will be downloaded for your ABI only when you ask for it, loaded dynamically, and come with its own license notices and the location of the matching source code. Without it, every 1.0.0 feature keeps working. The formats and the script interface of the library will be described when 1.1.0 is released.
-
-> Some codecs that FFmpeg supports, such as H.265 / HEVC and AAC, may be covered by patents in some countries or regions. The library is offered for convenience only and comes with no patent license; check the rules that apply to you before you use it.
+The FFmpeg library was not implemented. The plugin neither contains nor downloads FFmpeg; audio and video are encoded and decoded with the system codecs of the device. The supported formats are listed in the compatibility tables above.
 
 ******
 
@@ -270,7 +267,7 @@ native libraries: libandroidx.graphics.path.so of Jetpack Compose only (arm64-v8
 
 ******
 
-Plans, design decisions and progress are tracked as a checklist in ROADMAP.md. Unchecked items are plans, not features of the current version.
+Plans, design decisions and progress are recorded as a checklist in ROADMAP.md. Unchecked items were not implemented.
 
 - [View ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Slate-Studio/blob/master/ROADMAP.md)
 

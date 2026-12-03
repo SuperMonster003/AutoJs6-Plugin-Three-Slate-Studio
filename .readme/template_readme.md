@@ -166,8 +166,6 @@ video.transcodeAsync("/sdcard/Movies/big.mp4", { codec: "h265", height: 720 }).t
 
 {{ p_ffmpeg_library }}
 
-> {{ p_ffmpeg_patents }}
-
 ******
 
 ### {{ h3_plugin_interface }}
